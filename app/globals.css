@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:#090D16;color:#F8FAFC;font-family:var(--font-body),sans-serif}
+h1,h2,h3{font-family:var(--font-head),sans-serif}
+.glass{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px)}
+.glow{box-shadow:0 0 0 2px #4F46E5,0 0 28px 6px rgba(79,70,229,.6);transition:box-shadow .3s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
